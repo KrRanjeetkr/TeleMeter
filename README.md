@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Telemetry Launcher
 
 **Telemetry Launcher** is an Android home-screen launcher that doubles as a privacy-friendly, on-device **device telemetry dashboard**. It replaces your home screen while quietly recording screen time, data usage, cache growth, device health, and package install/uninstall events — all stored **locally** on the device, with nothing sent to any server.
@@ -135,3 +136,6 @@ All telemetry stays **on the device** in a local Room database. The app has no n
 ## License
 
 No license file is currently included in this repository. Add one (e.g. `LICENSE`) to declare usage terms before distributing.
+=======
+# TeleMeter
+>>>>>>> db8047d4e9d78c2f01833d402cbec9acf5716851
