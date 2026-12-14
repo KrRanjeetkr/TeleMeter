@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="telemetry_background">#0B1017</color>
+    <color name="telemetry_card">#151E29</color>
+    <color name="telemetry_border">#233040</color>
+    <color name="ic_launcher_background">#0B1017</color>
+</resources>

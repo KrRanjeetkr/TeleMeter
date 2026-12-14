@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme: a minimal dark, edge-to-edge shell.
+         All real styling is handled by Jetpack Compose (Material 3). -->
+    <style name="Theme.TelemetryLauncher" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/telemetry_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+</resources>

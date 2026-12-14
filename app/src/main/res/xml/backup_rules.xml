@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Room telemetry DB is device-local historical data; include it in backups. -->
+    <include domain="database" path="telemetry.db" />
+</full-backup-content>
